@@ -1,0 +1,3 @@
+Welcome to the FuelConsSim2 wiki!
+
+This repository includes a straight line acceleration simulator which can calculate the time and fuel consumption required to traverse a fixed distance for a given engine torque map and fuel consumption map, amongst other parameters such as transmission gear ratios. More advanced functionality includes the implementation of dynamic programming to find the optimal tradeoff between lap time and fuel consumption for the FSAE endurance and efficiency events, using past competition data.

@@ -9,8 +9,9 @@ Acceleration and Fuel Consumption Simulation
 Optimal Trajectory Generation via Dynamic Programming
 
 <img src="https://github.com/jkoszut2/FuelConsSim2/blob/main/wiki/ex_dynprog1.png" alt="Acceleration Sim Example" width="750"/>
-<br/>
+
 The examples below compare the actual time and fuel consumption trajectories to the boundary cases when the input is saturated, i.e., the input is 0 or 0.4.
+
 <img src="https://github.com/jkoszut2/FuelConsSim2/blob/main/wiki/ex_dynprog2.png" alt="Acceleration Sim Example" width="350"/>
 <img src="https://github.com/jkoszut2/FuelConsSim2/blob/main/wiki/ex_dynprog3.png" alt="Acceleration Sim Example" width="350"/>  
 
